@@ -1,0 +1,8 @@
+{
+  "name": "StrideScout",
+  "description": "Sports talent identification and scouting platform with AI-assisted trial video evaluation, verified scout portfolios, and strict athlete privacy controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
